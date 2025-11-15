@@ -56,7 +56,6 @@ public:
     Subsystem(Drivers* drivers);
 
     virtual ~Subsystem();
-
     /**
      * Called once when you add the Subsystem to the commandScheduler stored in the
      * Drivers class.
