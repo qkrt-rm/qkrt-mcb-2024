@@ -94,8 +94,11 @@ Robot::Robot(Drivers &drivers)
           agitatorCommand(velocityAgitatorSubsystem, drivers.controlOperatorInterface, 38),
           // rightSwitchUp(&drivers, {&moveIntegralCommand}, RemoteMapState(Remote::Switch::RIGHT_SWITCH, Remote::SwitchState::UP), false),
           // HCM(&drivers, {&moveIntegralCommand}, RemoteMapState(Remote::Switch::RIGHT_SWITCH, Remote::SwitchState::UP)),
-          flywheels(drivers),
-          flywheelsCommand(&flywheels, drivers.controlOperatorInterface, 0.345f)
+
+          //contruct flywheel subsystem
+
+          //construct flywheel command
+        
 {
 }
 

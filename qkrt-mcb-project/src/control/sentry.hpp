@@ -60,8 +60,10 @@ private:
     turret::TurretSubsystem turret;
     turret::TurretGimbalCommand turretGimbal;
 
-    flywheel::FlywheelSubsystem flywheels;
-    flywheel::FlywheelOnCommand flywheelsCommand;
+
+    //declare flywheel Subsystem
+
+    //declare flywheel command
 
     tap::motor::DjiMotor agitator;
  
